@@ -51,8 +51,42 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 [Sensirion I2C SCD4X embedded Library](https://github.com/Sensirion/embedded-i2c-scd4x.git)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I plan to leverage concepts and code patterns from earlier assignments and lectures in the Linux Embedded Systems specialization:
 
+
+Yocto Build Concepts
+
+From previous labs on creating custom layers and recipes, I will reuse the approach for building a custom application layer (meta-marko) and integrating additional packages (e.g., Mosquitto, Nginx).
+
+
+
+Device Communication
+
+The I²C interaction with the SCD41 sensor will build on techniques learned in assignments involving Linux device interfaces and /dev/i2c-* usage.
+
+
+
+Socket Programming (aesdsocket)
+
+While I won’t directly use aesdsocket, the knowledge of network communication and message handling from that assignment informs the MQTT client implementation and message flow.
+
+
+
+Character Device (aesdchar)
+
+Concepts from the aesdchar assignment (buffering, data integrity) will influence how sensor data is structured and transmitted reliably over MQTT.
+
+
+
+Multithreading and Synchronization
+
+Techniques from earlier labs will be applied in the C++ agent for handling periodic sensor reads and MQTT publishing without blocking.
+
+
+
+Build Automation and Cross-Compilation
+
+The Yocto-based build process will reuse skills from prior exercises on cross-compiling and integrating custom applications into an embedded Linux image.
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
