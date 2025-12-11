@@ -12,19 +12,13 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 * Read CO₂, temperature, and humidity from SCD41 via I²C
 * Format data as JSON and publish to MQTT topics
 
-
-Data Visualization:
-
-Web dashboard (HTML + JavaScript) using MQTT over WebSockets
-Real-time charts for CO₂, temperature, and humidity
-
-
-Secure OTA Updates:
-
-Implement A/B partitioning with RAUC
-Deploy signed update bundles via SSH
-Ensure rollback capability on failure
-
+## Data Visualization:
+* Web dashboard (HTML + JavaScript) using MQTT over WebSockets
+* Real-time charts for CO₂, temperature, and humidity
+## Secure OTA Updates:
+* Implement A/B partitioning with RAUC
+* Deploy signed update bundles via SSH
+* Ensure rollback capability on failure
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
