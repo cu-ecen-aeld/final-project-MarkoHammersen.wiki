@@ -1,8 +1,31 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project implements an embedded Linux system on a BeagleBone Black using Yocto. It connects to a Sensirion SCD41 sensor via I²C to measure CO₂ concentration, temperature, and humidity. The collected data is published through MQTT and visualized in real time on a web dashboard accessible from any client device. The system supports secure OTA updates using RAUC and SSH, ensuring reliability and maintainability.
+
+##Goals
+Yocto-based Linux Image for BeagleBone Black with integrated services:
+
+Mosquitto MQTT broker (with WebSocket support)
+Nginx web server for dashboard
+Custom C++ agent for sensor data acquisition and MQTT publishing
+
+
+Sensor Integration:
+
+Read CO₂, temperature, and humidity from SCD41 via I²C
+Format data as JSON and publish to MQTT topics
+
+
+Data Visualization:
+
+Web dashboard (HTML + JavaScript) using MQTT over WebSockets
+Real-time charts for CO₂, temperature, and humidity
+
+
+Secure OTA Updates:
+
+Implement A/B partitioning with RAUC
+Deploy signed update bundles via SSH
+Ensure rollback capability on failure
 
 
 # Target Build System
