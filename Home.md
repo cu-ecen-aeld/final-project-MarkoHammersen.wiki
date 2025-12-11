@@ -15,23 +15,48 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 ### Data Visualization:
 * Web dashboard (HTML + JavaScript) using MQTT over WebSockets
 * Real-time charts for CO₂, temperature, and humidity
-## Secure OTA Updates:
+
+### Secure OTA Updates:
 * Implement A/B partitioning with RAUC
 * Deploy signed update bundles via SSH
 * Ensure rollback capability on failure
 
-## Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
-
 ## Motivation
-Practical IoT Use Case: Air quality monitoring is critical for health and environmental applications.
-Embedded Linux Expertise: Demonstrates advanced skills in Yocto, device tree configuration, and system integration.
-Scalability & Maintainability: OTA updates allow remote maintenance without physical access.
-Security & Reliability: Using RAUC ensures signed, verified updates and rollback safety.
-Modern Architecture: Combines embedded hardware, real-time data streaming, and web technologies for a complete IoT solution.
+* Practical IoT Use Case: Air quality monitoring is critical for health and environmental applications.
+* Embedded Linux Expertise: Demonstrates advanced skills in Yocto, device tree configuration, and system integration.
+* Scalability & Maintainability: OTA updates allow remote maintenance without physical access.
+* Security & Reliability: Using RAUC ensures signed, verified updates and rollback safety.
+* Modern Architecture: Combines embedded hardware, real-time data streaming, and web technologies for a complete IoT solution.
+
+## Target Build System
+### Host OS:
+* Ubuntu 22.04 LTS (or Debian-based Linux) – officially supported by Yocto Project.
+### Yocto Release:
+* Scarthgap (Yocto 4.x) – current stable release.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+* BeagleBone Black (BBB)
+``Processor: TI AM335x ARM Cortex-A8
+Interfaces: I²C, SPI, UART, Ethernet
+Storage: microSD or eMMC
+Documentation:
+
+BeagleBone Black Official Page
+BeagleBone Black System Reference Manual
+
+
+
+
+
+Sensor:
+
+Sensirion SCD41 Development Board
+
+Measures CO₂, Temperature, Humidity
+Interface: I²C
+Documentation:
+
+Sensirion SCD4x Datasheet
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
