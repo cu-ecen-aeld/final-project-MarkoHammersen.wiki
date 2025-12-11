@@ -21,34 +21,34 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 * Deploy signed update bundles via SSH
 * Ensure rollback capability on failure
 
-## Motivation
+### Motivation
 * Practical IoT Use Case: Air quality monitoring is critical for health and environmental applications.
 * Embedded Linux Expertise: Demonstrates advanced skills in Yocto, device tree configuration, and system integration.
 * Scalability & Maintainability: OTA updates allow remote maintenance without physical access.
 * Security & Reliability: Using RAUC ensures signed, verified updates and rollback safety.
 * Modern Architecture: Combines embedded hardware, real-time data streaming, and web technologies for a complete IoT solution.
 
-## Target Build System
+# Target Build System
 ### Host OS:
 * Ubuntu 22.04 LTS (or Debian-based Linux) – officially supported by Yocto Project.
 ### Yocto Release:
 * Scarthgap (Yocto 4.x) – current stable release.
 
 # Hardware Platform
-## BeagleBone Black (BBB)
+### BeagleBone Black (BBB)
 * Processor: TI AM335x ARM Cortex-A8
 * Interfaces: I²C, SPI, UART, Ethernet
 * Storage: microSD or eMMC
 * Documentation, BeagleBone Black Official Page, BeagleBone Black System Reference Manual
 
-##  Sensor:
+###  Sensor:
 * Sensirion SCD41 Development Board
 * Measures CO₂, Temperature, Humidity
 * Interface: I²C
 * Documentation: [Sensirion SCD4x Datasheet](https://sensirion.com/products/catalog/SCD41)
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+[Sensirion I2C SCD4X embedded Library](https://github.com/Sensirion/embedded-i2c-scd4x.git)
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
