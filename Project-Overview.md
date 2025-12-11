@@ -91,13 +91,85 @@ Generating and managing X.509 certificates for signed OTA bundles.
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
-Buildroot or Yocto Repository will be hosted at [TBD]
-ApplicationX code will be hosted in in a repository at [TBD]
-We request X additional repositories for application Y and Z.
+
+Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/final-project-MarkoHammersen)
+scd4x application code will be hosted in in a repository at (https://github.com/Sensirion/embedded-i2c-scd4x.git)
 
 # Team project members:
-TBD: list members.  List high level role in the project for each member
+Marko - Developer
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+# Project Schedule Plan
+
+## Overall Timeline
+- **Duration:** ~3 weeks (3 sprints, each ~10 hours)
+- **Framework:** Scrum (with backlog, sprint planning, daily check-ins, review/demo)
+
+---
+
+## Sprint 1: Yocto Base + Sensor Integration
+**Goal:** Build Yocto image for BeagleBone Black, enable I²C, read SCD41 sensor, publish MQTT locally.
+
+| **Task**                                              | **Est. Time** |
+|-------------------------------------------------------|--------------|
+| Set up Yocto build environment (Ubuntu host)         | 2h |
+| Add layers: `meta-ti`, `meta-openembedded`, `meta-rauc`, custom layer | 1h |
+| Configure `local.conf` and `bblayers.conf`           | 1h |
+| Build minimal image with Mosquitto + SSH             | 2h |
+| Implement C++ agent for SCD41 (I²C read + JSON)      | 3h |
+| Test MQTT publish with `mosquitto_sub`               | 1h |
+
+**Deliverable:**  
+- Bootable Yocto image on BBB  
+- Sensor data published to MQTT topic locally  
+
+---
+
+## Sprint 2: Web Dashboard + MQTT/WebSockets
+**Goal:** Visualize sensor data in real time via browser.
+
+| **Task**                                              | **Est. Time** |
+|-------------------------------------------------------|--------------|
+| Configure Mosquitto for WebSockets (port 9001)       | 1h |
+| Add Nginx to Yocto image                              | 1h |
+| Develop HTML/JS dashboard (Paho MQTT client + Chart.js) | 4h |
+| Integrate dashboard into Yocto image (`nginx bbappend`) | 2h |
+| End-to-end test: sensor → MQTT → browser             | 2h |
+
+**Deliverable:**  
+- Web dashboard accessible via BBB IP  
+- Live CO₂/Temp/RH charts  
+
+---
+
+## Sprint 3: Secure OTA Updates
+**Goal:** Implement RAUC-based A/B OTA updates via SSH.
+
+| **Task**                                              | **Est. Time** |
+|-------------------------------------------------------|--------------|
+| Integrate RAUC into Yocto image                      | 2h |
+| Configure A/B slots and `system.conf`                | 2h |
+| Generate signed RAUC bundle                          | 2h |
+| Deploy update via SSH (`scp + rauc install`)         | 2h |
+| Test rollback scenario                                | 2h |
+
+**Deliverable:**  
+- OTA update mechanism working  
+- Signed bundle deployed remotely  
+- Rollback verified  
+
+---
+
+## Scrum Ceremonies
+- **Sprint Planning:** 30 min before each sprint  
+- **Daily Check-in:** 10 min (async if solo)  
+- **Sprint Review/Demo:** 30 min after each sprint  
+- **Retrospective:** 15 min  
+
+---
+
+### Definition of Done
+- Working Yocto image with integrated services  
+- Sensor data visible on dashboard  
+- OTA update tested and rollback verified  
