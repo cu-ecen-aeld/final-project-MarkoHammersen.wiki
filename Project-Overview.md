@@ -108,68 +108,38 @@ Marko - Developer
 
 ---
 
-## Sprint 1: Yocto Base + Sensor Integration
-**Goal:** Build Yocto image for BeagleBone Black, enable I²C, read SCD41 sensor, publish MQTT locally.
-
-| **Task**                                              | **Est. Time** |
-|-------------------------------------------------------|--------------|
-| Set up Yocto build environment (Ubuntu host)         | 2h |
-| Add layers: `meta-ti`, `meta-openembedded`, `meta-rauc`, custom layer | 1h |
-| Configure `local.conf` and `bblayers.conf`           | 1h |
-| Build minimal image with Mosquitto + SSH             | 2h |
-| Implement C++ agent for SCD41 (I²C read + JSON)      | 3h |
-| Test MQTT publish with `mosquitto_sub`               | 1h |
-
-**Deliverable:**  
-- Bootable Yocto image on BBB  
-- Sensor data published to MQTT topic locally  
+## Sprint 1 - Issue 1 — Yocto Image Setup
+**Goal:** Build a Yocto image for BeagleBone Black with I²C and Mosquitto enabled.  
+**Tasks:**  
+- [ ] Configure `bblayers.conf` and `local.conf` for BBB  
+- [ ] Add packages: Mosquitto, SSH  
+- [ ] Build and flash image to BBB  
+**Done:** BBB boots and SSH works.
 
 ---
 
-## Sprint 2: Web Dashboard + MQTT/WebSockets
-**Goal:** Visualize sensor data in real time via browser.
-
-| **Task**                                              | **Est. Time** |
-|-------------------------------------------------------|--------------|
-| Configure Mosquitto for WebSockets (port 9001)       | 1h |
-| Add Nginx to Yocto image                              | 1h |
-| Develop HTML/JS dashboard (Paho MQTT client + Chart.js) | 4h |
-| Integrate dashboard into Yocto image (`nginx bbappend`) | 2h |
-| End-to-end test: sensor → MQTT → browser             | 2h |
-
-**Deliverable:**  
-- Web dashboard accessible via BBB IP  
-- Live CO₂/Temp/RH charts  
+## Sprint 1 - Issue 2 — Enable I²C and Connect SCD41
+**Goal:** Wire SCD41 sensor and verify detection on BBB.  
+**Tasks:**  
+- [ ] Wire SDA/SCL + power  
+- [ ] Run `i2cdetect -y 2` to confirm sensor address  
+**Done:** Sensor visible on `/dev/i2c-2`.
 
 ---
 
-## Sprint 3: Secure OTA Updates
-**Goal:** Implement RAUC-based A/B OTA updates via SSH.
-
-| **Task**                                              | **Est. Time** |
-|-------------------------------------------------------|--------------|
-| Integrate RAUC into Yocto image                      | 2h |
-| Configure A/B slots and `system.conf`                | 2h |
-| Generate signed RAUC bundle                          | 2h |
-| Deploy update via SSH (`scp + rauc install`)         | 2h |
-| Test rollback scenario                                | 2h |
-
-**Deliverable:**  
-- OTA update mechanism working  
-- Signed bundle deployed remotely  
-- Rollback verified  
+## Sprint 1 - Issue 3 — Implement C++ Agent
+**Goal:** Read SCD41 data and print to console.  
+**Tasks:**  
+- [ ] Create C++ app using Linux I²C API  
+- [ ] Read CO₂, Temp, RH and output JSON to console  
+**Done:** Console shows valid sensor readings.
 
 ---
 
-## Scrum Ceremonies
-- **Sprint Planning:** 30 min before each sprint  
-- **Daily Check-in:** 10 min (async if solo)  
-- **Sprint Review/Demo:** 30 min after each sprint  
-- **Retrospective:** 15 min  
+## Sprint 1 - Issue 4 — End-to-End Test
+**Goal:** Validate image + sensor + agent.  
+**Tasks:**  
+- [ ] Boot BBB, start agent  
+- [ ] Confirm readings update every few seconds  
+**Done:** At least 10 consecutive valid outputs.
 
----
-
-### Definition of Done
-- Working Yocto image with integrated services  
-- Sensor data visible on dashboard  
-- OTA update tested and rollback verified  
