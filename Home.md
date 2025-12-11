@@ -1,18 +1,18 @@
 # Overview
 This project implements an embedded Linux system on a BeagleBone Black using Yocto. It connects to a Sensirion SCD41 sensor via I²C to measure CO₂ concentration, temperature, and humidity. The collected data is published through MQTT and visualized in real time on a web dashboard accessible from any client device. The system supports secure OTA updates using RAUC and SSH, ensuring reliability and maintainability.
 
-## Goals
+### Goals
 
 Yocto-based Linux Image for BeagleBone Black with integrated services:
 * Mosquitto MQTT broker (with WebSocket support)
 * Nginx web server for dashboard
 * Custom C++ agent for sensor data acquisition and MQTT publishing
 
-## Sensor Integration:
+### Sensor Integration:
 * Read CO₂, temperature, and humidity from SCD41 via I²C
 * Format data as JSON and publish to MQTT topics
 
-## Data Visualization:
+### Data Visualization:
 * Web dashboard (HTML + JavaScript) using MQTT over WebSockets
 * Real-time charts for CO₂, temperature, and humidity
 ## Secure OTA Updates:
@@ -20,8 +20,15 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 * Deploy signed update bundles via SSH
 * Ensure rollback capability on failure
 
-# Target Build System
+## Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
+
+## Motivation
+Practical IoT Use Case: Air quality monitoring is critical for health and environmental applications.
+Embedded Linux Expertise: Demonstrates advanced skills in Yocto, device tree configuration, and system integration.
+Scalability & Maintainability: OTA updates allow remote maintenance without physical access.
+Security & Reliability: Using RAUC ensures signed, verified updates and rollback safety.
+Modern Architecture: Combines embedded hardware, real-time data streaming, and web technologies for a complete IoT solution.
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
