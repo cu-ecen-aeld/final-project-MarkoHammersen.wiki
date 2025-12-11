@@ -36,7 +36,7 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 
 # Hardware Platform
 * BeagleBone Black (BBB)
-** Processor: TI AM335x ARM Cortex-A8
+* * Processor: TI AM335x ARM Cortex-A8
 ** Interfaces: I²C, SPI, UART, Ethernet
 ** Storage: microSD or eMMC
 ** Documentation:
