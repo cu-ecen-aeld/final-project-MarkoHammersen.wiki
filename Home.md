@@ -35,20 +35,17 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 * Scarthgap (Yocto 4.x) – current stable release.
 
 # Hardware Platform
-* BeagleBone Black (BBB)
-* * Processor: TI AM335x ARM Cortex-A8
-** Interfaces: I²C, SPI, UART, Ethernet
-** Storage: microSD or eMMC
-** Documentation:
-*** BeagleBone Black Official Page
-*** BeagleBone Black System Reference Manual
+## BeagleBone Black (BBB)
+* Processor: TI AM335x ARM Cortex-A8
+* Interfaces: I²C, SPI, UART, Ethernet
+* Storage: microSD or eMMC
+* Documentation, BeagleBone Black Official Page, BeagleBone Black System Reference Manual
 
-* Sensor:
-** Sensirion SCD41 Development Board
-** Measures CO₂, Temperature, Humidity
-** Interface: I²C
-** Documentation:
-*** [Sensirion SCD4x Datasheet](https://sensirion.com/products/catalog/SCD41)
+##  Sensor:
+* Sensirion SCD41 Development Board
+* Measures CO₂, Temperature, Humidity
+* Interface: I²C
+* Documentation: [Sensirion SCD4x Datasheet](https://sensirion.com/products/catalog/SCD41)
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
