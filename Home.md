@@ -4,16 +4,13 @@ This project implements an embedded Linux system on a BeagleBone Black using Yoc
 ## Goals
 
 Yocto-based Linux Image for BeagleBone Black with integrated services:
+* Mosquitto MQTT broker (with WebSocket support)
+* Nginx web server for dashboard
+* Custom C++ agent for sensor data acquisition and MQTT publishing
 
-Mosquitto MQTT broker (with WebSocket support)
-Nginx web server for dashboard
-Custom C++ agent for sensor data acquisition and MQTT publishing
-
-
-Sensor Integration:
-
-Read CO₂, temperature, and humidity from SCD41 via I²C
-Format data as JSON and publish to MQTT topics
+## Sensor Integration:
+* Read CO₂, temperature, and humidity from SCD41 via I²C
+* Format data as JSON and publish to MQTT topics
 
 
 Data Visualization:
