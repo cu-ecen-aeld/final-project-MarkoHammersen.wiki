@@ -99,18 +99,5 @@ scd4x application code will be hosted in in a repository at (https://github.com/
 Marko - Developer
 
 # Schedule Page
-
-# Project Schedule Plan
-
-## Overall Timeline
-- **Duration:** ~3 weeks (3 sprints, each ~10 hours)
-- **Framework:** Scrum (with backlog, sprint planning, daily check-ins, review/demo)
-
----
-
-## Sprint 1 - Issue 1 — Yocto Image Setup
-## Sprint 1 - Issue 2 — Enable I²C and Connect SCD41
-## Sprint 1 - Issue 3 — Implement C++ Agent
-## Sprint 1 - Issue 4 — End-to-End Test
 [see Schedule Page](https://github.com/users/MarkoHammersen/projects/2)
 
