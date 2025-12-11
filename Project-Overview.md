@@ -109,37 +109,8 @@ Marko - Developer
 ---
 
 ## Sprint 1 - Issue 1 — Yocto Image Setup
-**Goal:** Build a Yocto image for BeagleBone Black with I²C and Mosquitto enabled.  
-**Tasks:**  
-- [ ] Configure `bblayers.conf` and `local.conf` for BBB  
-- [ ] Add packages: Mosquitto, SSH  
-- [ ] Build and flash image to BBB  
-**Done:** BBB boots and SSH works.
-
----
-
 ## Sprint 1 - Issue 2 — Enable I²C and Connect SCD41
-**Goal:** Wire SCD41 sensor and verify detection on BBB.  
-**Tasks:**  
-- [ ] Wire SDA/SCL + power  
-- [ ] Run `i2cdetect -y 2` to confirm sensor address  
-**Done:** Sensor visible on `/dev/i2c-2`.
-
----
-
 ## Sprint 1 - Issue 3 — Implement C++ Agent
-**Goal:** Read SCD41 data and print to console.  
-**Tasks:**  
-- [ ] Create C++ app using Linux I²C API  
-- [ ] Read CO₂, Temp, RH and output JSON to console  
-**Done:** Console shows valid sensor readings.
-
----
-
 ## Sprint 1 - Issue 4 — End-to-End Test
-**Goal:** Validate image + sensor + agent.  
-**Tasks:**  
-- [ ] Boot BBB, start agent  
-- [ ] Confirm readings update every few seconds  
-**Done:** At least 10 consecutive valid outputs.
+[see Schedule Page](https://github.com/users/MarkoHammersen/projects/2)
 
