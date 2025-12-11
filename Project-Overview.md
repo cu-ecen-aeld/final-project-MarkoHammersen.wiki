@@ -66,7 +66,26 @@ Techniques from earlier labs will be applied in the C++ agent for handling perio
 The Yocto-based build process will reuse skills from prior exercises on cross-compiling and integrating custom applications into an embedded Linux image.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+## Topics Discussed in Class but Not Included in Previous Assignments
+### Yocto BSP Customization
+Using meta-ti for BeagleBone Black and adding custom layers for application integration.
+### Device Tree Overlays
+Configuring I²C pins for the SCD41 sensor and ensuring proper hardware mapping.
+### WebSocket Integration with MQTT
+Extending Mosquitto configuration to support WebSockets for browser-based clients.
+### Secure OTA Updates with RAUC
+Implementing A/B partitioning and signed bundle deployment via SSH.
+## Topics Not Yet Discussed in Class
+### Sensirion SCD41 Sensor Integration
+Reading CO₂, temperature, and humidity via I²C using Linux APIs.
+### C++ MQTT Client Development
+Using Eclipse Paho C++ library for robust MQTT publishing from the embedded device.
+### Web Dashboard Development
+Building a real-time visualization using HTML, JavaScript, and Chart.js for IoT data.
+### TLS for MQTT and WebSockets
+Adding encryption for secure data transmission between device and client.
+### RAUC Key Management
+Generating and managing X.509 certificates for signed OTA bundles.
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
