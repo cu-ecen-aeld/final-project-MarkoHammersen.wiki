@@ -36,29 +36,19 @@ Yocto-based Linux Image for BeagleBone Black with integrated services:
 
 # Hardware Platform
 * BeagleBone Black (BBB)
-> Processor: TI AM335x ARM Cortex-A8
-Interfaces: I²C, SPI, UART, Ethernet
-Storage: microSD or eMMC
-Documentation:
+** Processor: TI AM335x ARM Cortex-A8
+** Interfaces: I²C, SPI, UART, Ethernet
+** Storage: microSD or eMMC
+** Documentation:
+*** BeagleBone Black Official Page
+*** BeagleBone Black System Reference Manual
 
-BeagleBone Black Official Page
-BeagleBone Black System Reference Manual
-
-
-
-
-
-Sensor:
-
-Sensirion SCD41 Development Board
-
-Measures CO₂, Temperature, Humidity
-Interface: I²C
-Documentation:
-
-Sensirion SCD4x Datasheet
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+* Sensor:
+** Sensirion SCD41 Development Board
+** Measures CO₂, Temperature, Humidity
+** Interface: I²C
+** Documentation:
+*** [Sensirion SCD4x Datasheet](https://sensirion.com/products/catalog/SCD41)
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
